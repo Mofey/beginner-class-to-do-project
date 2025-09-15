@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!--
+  index.html
+  Simple teachable website (ES6) - Teacher Example
+  Author: Teacher Example
+  Date: 2025-09-09
+  License: MIT
+
+  This page is intentionally simple and heavily commented so that a teacher
+  can explain structure, semantic tags, and how HTML connects with CSS and JS.
+-->
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Teachable Site — HTML/CSS/ES6 JS</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Header: site title and navigation -->
+    <header class="site-header" role="banner">
+      <!-- Teachers: explain why use <header> and semantic nav -->
+      <div class="container">
+        <h1 id="site-title">Teachable Site</h1>
+        <nav aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#todo">To-Do</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero: introduction and image -->
+    <main>
+      <section id="hero" class="hero container" aria-labelledby="hero-title">
+        <!-- Teachers: show how image + alt text improves accessibility -->
+        <img src="assets/hero.svg" alt="Illustration of coding on a laptop" class="hero-img" />
+        <div class="hero-content">
+          <h2 id="hero-title">Learn the web — HTML, CSS, and ES6 JavaScript</h2>
+          <p class="lead">
+            Small teachable project demonstrating semantic HTML, responsive CSS, and modern (ES6) JavaScript.
+          </p>
+        </div>
+      </section>
+
+      <!-- Features: 3 responsive cards -->
+      <section id="features" class="features container" aria-labelledby="features-title">
+        <h3 id="features-title">Features</h3>
+        <div class="card-grid">
+          <article class="card">
+            <h4>Semantic HTML</h4>
+            <p>Use of headings, sections, and accessible forms.</p>
+          </article>
+          <article class="card">
+            <h4>Responsive CSS</h4>
+            <p>Mobile-first layout with CSS variables and Flexbox/Grid.</p>
+          </article>
+          <article class="card">
+            <h4>ES6 JavaScript</h4>
+            <p>Small app (To-Do) showing modern JS, event handlers, and localStorage.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- To-Do: small interactive widget -->
+      <section id="todo" class="todo container" aria-labelledby="todo-title">
+        <h3 id="todo-title">To-Do (Interactive demo)</h3>
+        <!-- Teachers: explain role of form and label for accessibility -->
+        <form id="todo-form" aria-label="Add a new task">
+          <label for="task-input" class="sr-only">Task</label>
+          <input id="task-input" name="task" type="text" placeholder="Add a new task" required />
+          <button type="submit" id="add-btn">Add</button>
+        </form>
+
+        <ul id="tasks-list" aria-live="polite" class="tasks-list">
+          <!-- Tasks rendered by JS -->
+        </ul>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <p>Teacher Example — Teachable Site. Built for classroom use. Accessible & responsive.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="js/script.js"></script>
+  </body>
+</html>
