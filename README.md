@@ -1,4 +1,4 @@
-# Teachable Site — README
+# Teachable Site
 
 A step-by-step learning roadmap to build the **Teachable Site** (HTML / CSS / ES6 JavaScript To-Do app). This README is written for teachers and learners: follow the steps in order, open the related project files, complete the exercises, and use the checkpoints to confirm understanding.
 
@@ -7,7 +7,7 @@ A step-by-step learning roadmap to build the **Teachable Site** (HTML / CSS / ES
 ## Project overview
 
 **Files**
-- `index.html` — markup, structure, and accessible attributes  
+- `html/index.html` — markup, structure, and accessible attributes  
 - `css/styles.css` — design tokens, layout, and responsive styles  
 - `js/script.js` — ES6 JavaScript app: state, DOM, events, and persistence
 
@@ -18,7 +18,7 @@ A step-by-step learning roadmap to build the **Teachable Site** (HTML / CSS / ES
 
 ## How to use this README
 
-1. Start at **Step 1** and follow the steps in order — concepts build on previous steps.  
+1. Start at **Step 1** and follow the steps in order, concepts build on previous steps.  
 2. For each step:
    - Read the concept summary.
    - Open the referenced file(s).
@@ -41,7 +41,7 @@ A step-by-step learning roadmap to build the **Teachable Site** (HTML / CSS / ES
 **Goal:** Understand how HTML, CSS and JS connect.
 
 **Concepts**
-- `index.html`, `css/styles.css`, `js/script.js`
+- `html/index.html`, `css/styles.css`, `js/script.js`
 - `<link rel="stylesheet">` and `<script type="module">`
 - Semantic tags: `header`, `main`, `section`, `footer`
 
@@ -65,7 +65,7 @@ A step-by-step learning roadmap to build the **Teachable Site** (HTML / CSS / ES
 - Accessibility: `aria-*`, `role`, `alt`, `aria-live`, `.sr-only`
 - Importance of `id` attributes
 
-**Files:** `index.html`
+**Files:** `html/index.html`
 
 **Exercises**
 - Add an accessible `type="date"` field with a proper label.
